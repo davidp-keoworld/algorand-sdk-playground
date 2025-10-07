@@ -1,0 +1,18 @@
+{
+  "name": "algorand-playground",
+  "version": "1.0.0",
+  "description": "Algorand playground c:",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "."
+  },
+  "author": "David Perdomo",
+  "license": "ISC",
+  "dependencies": {
+    "algosdk": "^3.1.0"
+  }
+}

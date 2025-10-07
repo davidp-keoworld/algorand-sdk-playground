@@ -1,0 +1,20 @@
+Dirección de la cuenta: Address {
+  publicKey: Uint8Array(32) [
+     88, 229, 229, 104, 243,  42, 244, 201,
+    112,  74,  79, 142,  22, 143, 101,  94,
+    240,  39, 246, 214, 154,  47,  16, 102,
+     82,  87,  51, 192,  41,  52, 170, 237
+  ]
+}
+Frase mnemónica: base absent wrap spatial pave custom confirm dentist liar december birth invite leopard venue test record cabbage surround grape corn bean recycle repair above diesel
+LDS6K2HTFL2MS4CKJ6HBND3FL3YCP5WWTIXRAZSSK4Z4AKJUVLWXSMYVI4
+
+-------------------____________
+Clave privada de la cuenta: ZU4GALY4EYDKD44NBQOH5I7BTRNOIES2JII42HRTC5IHLGAIGTIWV6OFFM
+Clave privada de la cuenta: Uint8Array(32) [
+  205,  56, 96,  47,  28,  38,   6, 161,
+  243, 141, 12,  28, 126, 163, 225, 156,
+   90, 228, 18,  90,  74,  17, 205,  30,
+   51,  23, 80, 117, 152,   8,  52, 209
+]
+Frase mnemónica: tumble math pistol purse noise broom wedding swift inch half purity merry century open industry enable flash palace script hotel unhappy stamp found ability rifle
